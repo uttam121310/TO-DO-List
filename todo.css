@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Poppins', sans-serif;
+
+}
+body{
+    background-color:rgb(232,238,235);
+
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.input-container{
+    width: 100%;
+    max-width:500px;
+    text-align:center;
+    padding:20px;
+}
+.input-container input[type="text"]{
+    width:70%;
+    padding: 4px 8px;
+}
+.input-container input[type="button"]{
+    background-color: rgb(2, 76, 52);
+    color: white;
+    font-weight: 700;
+    margin-left: 1px;
+    cursor: pointer;
+    padding: 4px 8px;
+
+
+}
+.input-container input[type="button"]:hover{
+    background-color: rgb(12, 173, 120);
+}
+ul{
+    width: 100%;
+    max-width: 450px;
+    /* display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center; */
+}
+ul li{
+    list-style-type: none;
+    cursor: pointer;
+    margin-block-end: 12px;
+    border-radius: 8px;
+    border: 0.12px solid rgb(237, 244, 230);
+    padding:12px ;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition:background-color 0.5s ;
+}
+
+ul li:hover{
+    background-color:aliceblue;
+}
+
+ul li p{
+    flex-grow: 1;
+    padding: 2px;
+}
+.btn{
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: none;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 8px;
+}
+.deleteBtn{
+    color: rgb(206, 12, 12);
+}
+.EditBtn{
+    color: rgb(19, 19, 154);
+}
